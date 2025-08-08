@@ -52,9 +52,7 @@ nc -zv <ip> <port>
 UFW filters traffic based on predefined rules, controlling **inbound** and **outbound** connections.
 It’s a security gatekeeper for your Linux system. 🚪
 
----
 
-💡 *Tip:* Always ensure SSH is allowed before enabling UFW on remote systems.
 
 ```
 
